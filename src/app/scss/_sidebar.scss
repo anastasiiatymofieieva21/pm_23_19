@@ -3,51 +3,75 @@
   z-index: 2;
   background-color: $dark-bg;
   color: $text-light;
-  height: 100%;
+  
   padding: ($base-padding * 2) !important;
-
-  
-
-  
+padding-top: 3rem !important;
   .small, small {
     font-size: 0.95rem; 
   }
 
   // Фотографія
   .profile-photo {
+  margin-bottom: $top-zone-gap;
+
+  .photo-wrapper {
+    display: block;
+    box-sizing: border-box;
+    max-width: 300px;
+    margin: 0 auto;
+    border: 8px solid $text-light;
+
+    img {
+      display: block;
+      width: 100%;
+    }
+  }
+
+  @media (min-width: 768px) {
+    height: $top-zone-height;
+
     .photo-wrapper {
-      border: 8px solid white;
-      display: inline-block;
-      padding: 0;
+      height: 100%;
+
       img {
-        width: 100%;
-        max-width: 280px;
-        display: block;
+        height: 100%;
+        object-fit: cover;
       }
     }
   }
+   .sidebar-block:not(:last-child) {
+  margin-bottom: 2rem !important;
+}
+
+.education-item:last-child,
+.reference-item:last-child {
+  margin-bottom: 0 !important;
+}
+}
 
   // Заголовки секцій (EDUCATION, REFERENCES, LANGUAGES)
   .sidebar-title {
-    display: flex;
-    align-items: center;
-    border-bottom: 2px solid white;
-    padding-bottom: 0.5rem;
-    margin-bottom: 1.5rem;
-    font-weight: 800;
-    font-size: 1.75rem; 
-    letter-spacing: 1px;
+  display: flex;
+  align-items: flex-end;
+  border-bottom: 2px solid $text-light;
+  padding-bottom: 0;
+  margin-bottom: 1.5rem;
+  font-weight: 800;
+  font-size: 1.8rem;
+  line-height: 1.25;
+  letter-spacing: 1px;
 
-    .icon-box-sidebar {
-      @include flex-center;
-      width: $icon-sidebar-size;
-      height: $icon-sidebar-size;
-      background-color: $primary-yellow;
-      color: $dark-bg;
-      margin-right: 12px;
-      font-size: $icon-sidebar-size * 0.5;
-    }
+  .icon-box-sidebar {
+    @include flex-center;
+    flex-shrink: 0;
+    width: $icon-sidebar-size;
+    height: $icon-sidebar-size;
+    background-color: $primary-yellow;
+    color: $dark-bg;
+    margin-right: 12px;
+    font-size: $icon-sidebar-size * 0.5;
   }
+}
 
   // Блок Освіта
   .education-item {
@@ -70,7 +94,7 @@
     }
 
     .text-light-gray {
-      color: #ced4da;
+      color: $light-gray;
       font-weight: 300;
       line-height: 1.5;
       font-size: 0.95rem; 
@@ -100,6 +124,8 @@
   // Блок Мови
   .languages-list {
     li {
+      @include flex-between-center;
+
       .lang-name {
         position: relative;
         padding-left: 20px;
@@ -120,11 +146,17 @@
       .custom-progress {
         width: 55%;
         height: 4px; 
-        background-color: #495057;
+        background-color: $grey;
         
         .custom-progress-bar {
           height: 100%;
           background-color: $primary-yellow;
+
+          &.w-90 { width: 90%; }
+          &.w-80 { width: 80%; }
+          &.w-75 { width: 75%; }
+          &.w-60 { width: 60%; }
+          &.w-50 { width: 50%; }
         }
       }
     }

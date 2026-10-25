@@ -1,8 +1,14 @@
 // Змінні кольорів 
-$primary-yellow: #f3c300; // Той самий теплий жовтий колір з макету
-$dark-bg: #212529;        // Темний колір для тексту та ліній
+$primary-yellow: #f3c300; 
+$dark-bg: #212529;        
 $text-dark: #000000; 
-$text-light: #ffffff;     // Білий колір для тексту
+$text-light: #ffffff;  
+$light-gray: #ced4da;
+$grey:#495057;
+$brown:#333;
+$top-zone-height: 340px;   // висота верхньої зони (фото зліва = шапка справа)
+$top-zone-gap: 2.5rem;     // відступ від верхньої зони до заголовків
+$icon-sidebar-size: 35px;
 
 // Математичні розрахунки 
 $base-padding: 1.5rem; // Базовий відступ 

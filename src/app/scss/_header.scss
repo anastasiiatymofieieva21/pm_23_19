@@ -3,63 +3,74 @@
 
 .icon-box {
 
-  @include flex-center;
+@include flex-center;
   width: $icon-box-size;
   height: $icon-box-size;
   background-color: $primary-yellow;
-  color: #000;
+  color: $text-dark;
   font-size: $icon-box-size * 0.5;
 }
 
 .resume-header {
-.header-yellow-block {
-position: relative;
+  @media (min-width: 768px) {
+    display: flex;
+    flex-direction: column;
+    height: $top-zone-height;
+    margin-bottom: $top-zone-gap;
 
-padding: $base-padding $base-padding $base-padding ($base-padding * 3);
-z-index: 1;
-
-// Створюємо фон, який вилазить за межі блоку вліво
-&::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: -100vh; 
-  right: 0;
-  background-color: $primary-yellow;
-  z-index: -1; 
-}
-
-h1 {
-  font-size: 3.5rem;
-  line-height: 0.9;  
-  letter-spacing: 1px;
-  
-  .fw-bolder {
-    font-weight: 900 !important; 
+    > .row {
+      margin-top: auto;
+    }
   }
-  
-  .fw-light {
-    font-weight: 300 !important; 
+
+  .header-yellow-block {
+  position: relative;
+
+  padding: $base-padding $base-padding $base-padding $base-padding;
+  z-index: 1;
+
+  // Створюємо фон, який вилазить за межі блоку вліво
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: -100vh; 
+    right: 0;
+    background-color: $primary-yellow;
+    z-index: -1; 
   }
-}
 
-p {
-  letter-spacing: 4px; 
-  font-size: 1.1rem;
-}
+  h1 {
+    font-size: 3.5rem;
+    line-height: 0.9;  
+    letter-spacing: 1px;
+    
+    .fw-bolder {
+      font-weight: 900 !important; 
+    }
+    
+    .fw-light {
+      font-weight: 300 !important; 
+    }
+  }
+
+  p {
+    letter-spacing: 4px; 
+    font-size: 1.1rem;
+  }
 
 
 
-}
+  }
 
-.contact-info {
-li {
-@extend %bottom-border-list;
+  .contact-info {
+  li {
+  @extend %bottom-border-list;
 
-  
-}
+    
+  }
 
 
-}
+  }
 }
