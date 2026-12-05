@@ -54,13 +54,20 @@ function images() {
     .pipe(imagemin())
     .pipe(dest('dist/images'));
 }
+// 6.1. Копіювання data.json у dist
+function copyData() {
+  return src('src/app/js/data.json')
+    .pipe(dest('dist'))
+    .pipe(browserSync.stream()); 
+}
 
 // 7. Локальний сервер BrowserSync
 function server() {
   browserSync.init({
     server: {
       baseDir: 'dist'
-    }
+    },
+    ui: false
   });
 }
 
@@ -69,6 +76,7 @@ function watching() {
   watch(['src/app/**/*.html'], html);
   // Слідкуємо за всіма .scss файлами, щоб при зміні будь-якого модуля Gulp перезібрав main.scss
   watch(['src/app/scss/**/*.scss'], styles);
+   watch(['src/app/js/data.json'], copyData);  
   watch(['src/app/js/**/*.js'], scripts);
   watch(['src/app/images/**/*'], images);
 }
@@ -78,7 +86,18 @@ exports.html = html;
 exports.styles = styles;
 exports.scripts = scripts;
 exports.images = images;
+exports.data = copyData;
 exports.bootstrap = parallel(copyBootstrapCSS, copyBootstrapJS);
 
+
 // Головний таск
-exports.default = parallel(copyBootstrapCSS, copyBootstrapJS, html, styles, scripts, images, server, watching);
+exports.default = series(
+  copyBootstrapCSS,
+  copyBootstrapJS,
+  copyData,
+  html,
+  styles,
+  scripts,
+  images,
+  parallel(server, watching)
+);

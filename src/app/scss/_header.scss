@@ -1,6 +1,7 @@
 
 
-
+@use 'variables' as *;
+@use 'mixins' as *;
 .icon-box {
 
 @include flex-center;
@@ -29,7 +30,7 @@
   padding: $base-padding $base-padding $base-padding $base-padding;
   z-index: 1;
 
-  // Створюємо фон, який вилазить за межі блоку вліво
+  // Створюємо фон, який вилазить за межі блоку вліво .
   &::before {
     content: '';
     position: absolute;
@@ -37,7 +38,7 @@
     bottom: 0;
     left: -100vh; 
     right: 0;
-    background-color: $primary-yellow;
+    background-color: green;
     z-index: -1; 
   }
 

@@ -1,6 +1,6 @@
-@import 'variables';
-@import 'mixins';
-@import 'header';
-@import 'sidebar';
-@import 'experience';
-@import 'skills-hobbies';
+@use 'variables';
+@use'mixins';
+@use 'header';
+@use 'sidebar';
+@use 'experience';
+@use 'skills-hobbies';

@@ -1,0 +1,36 @@
+{
+  "person": {
+    "firstName": "Brian D",
+    "lastName": "Paterson"
+  },
+  "jobs": [
+    {
+      "period": "2021 - Present",
+      "company": "Creative Agency",
+      "location": "Chicago",
+      "position": "Senior Web Designer",
+      "description": "Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged."
+    },
+    {
+      "period": "2018 - 2021",
+      "company": "Creative Market",
+      "location": "United Kingdom",
+      "position": "Graphic Designer",
+      "description": "Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged."
+    },
+    {
+      "period": "2015 - 2018",
+      "company": "Marketing Agency",
+      "location": "United Kingdom",
+      "position": "Marketing Manager",
+      "description": "Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged."
+    },
+    {
+      "period": "2013 - 2015",
+      "company": "Creative Agency",
+      "location": "Chicago",
+      "position": "Junior Web Designer",
+      "description": "Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged."
+    }
+  ]
+}

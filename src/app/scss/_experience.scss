@@ -1,3 +1,5 @@
+@use 'variables' as *;
+@use 'mixins' as *;
 .main-section {
   position: relative;
   z-index: 1;
@@ -81,7 +83,7 @@
       .job-desc {
         font-size: 0.9rem;
         line-height: 1.6;
-        color: #333; 
+        color: $brown; 
       }
     }
   }
